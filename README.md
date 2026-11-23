@@ -1,4 +1,4 @@
-<p align="center"><a href="#lailow">LAILOW</a> &nbsp; / &nbsp; <a href="#research">RESEARCH</a> &nbsp; / &nbsp; <a href="#apogee">APOGEE</a> &nbsp; / &nbsp; <a href="#engineering">ENGINEERING</a></p>
+<p align="center"><a href="#lailow">LAILOW</a> &nbsp; / &nbsp; <a href="#research">RESEARCH</a> &nbsp; / &nbsp; <a href="#wallboy">WALLBOY</a> &nbsp; / &nbsp; <a href="#apogee">APOGEE</a> &nbsp; / &nbsp; <a href="#engineering">ENGINEERING</a></p>
 
 <a id="lailow"></a>
 ## LAILOW
@@ -25,6 +25,21 @@ I'm developing LAILOW to connect campaign metrics, visual analysis and question 
 <sub>Award visuals supplied by me; the [official result](research/olive-knot-ai/AWARDS_AND_SOURCES.md) documents the national second-place Software award.</sub>
 
 **[Explore the full project ↗](https://github.com/erudaperu/erudaperu/tree/main/research/olive-knot-ai)** · [English poster](research/olive-knot-ai/media/public-research-poster.pdf) · [Presentation](research/olive-knot-ai/media/public-presentation.pdf)
+
+<a id="wallboy"></a>
+## WallBoy · AI Rival
+
+**My reinforcement-learning playground · in progress**
+
+I'm building a cyberpunk runner to learn how reinforcement learning works in practice: train a small PyTorch DQN from random weights, adjust its settings, and compare saved runs. It connects the look of my C++ Wallboy clock/timer/alarm project with an interactive learning lab.
+
+<p align="left"><a href="https://github.com/erudaperu/WallBoy"><img src="https://raw.githubusercontent.com/erudaperu/WallBoy/main/assets/arcade.png" alt="WallBoy's working Pygame arcade mode with double jumps, procedural obstacles and adjustable text controls" width="82%"></a><br><sub>The playable arcade mode. The trained bot currently learns the separate single-jump Classic game.</sub></p>
+
+<table><tr><td width="50%" valign="top"><a href="https://github.com/erudaperu/WallBoy#work-in-progress"><img src="https://raw.githubusercontent.com/erudaperu/WallBoy/main/assets/training-settings.png" alt="WallBoy training lab with editable reinforcement-learning settings and information explanations" width="100%"></a><br><sub>19 adjustable settings, with explanations built into the interface.</sub></td><td width="50%" valign="top"><a href="https://github.com/erudaperu/WallBoy#work-in-progress"><img src="https://raw.githubusercontent.com/erudaperu/WallBoy/main/assets/run-comparison.png" alt="WallBoy comparison graph with three recorded training runs selected" width="100%"></a><br><sub>Saved runs on one graph. These repeat runs overlap because their recorded curves match.</sub></td></tr></table>
+
+**Current stage:** playable app, configurable DQN training, saved-run comparisons and tested C++ policy export. I'm using it to learn through controlled experiments; training an agent for the double-jump game and integrating the policy into the C++ app are still ahead. Developed with AI assistance.
+
+**[Explore WallBoy ↗](https://github.com/erudaperu/WallBoy)** · [Learning guide](https://github.com/erudaperu/WallBoy/blob/main/docs/LEARNING_GUIDE.md) · [Training code](https://github.com/erudaperu/WallBoy/blob/main/wallboy/agent.py)
 
 <a id="apogee"></a>
 ## APOGEE
